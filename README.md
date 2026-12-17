@@ -1,5 +1,7 @@
 # InvoiceDesk
 
+[![tests](https://github.com/mahamed-yasser/invoicedesk/actions/workflows/tests.yml/badge.svg)](https://github.com/mahamed-yasser/invoicedesk/actions/workflows/tests.yml)
+
 Clients, invoices, payments and a receivables dashboard for freelancers and small agencies. Local demo project. Demo clients and amounts are fictional.
 
 ![InvoiceDesk screen](docs/02-dashboard.png)
